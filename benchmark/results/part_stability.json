@@ -1,0 +1,26 @@
+{
+ "tender_id": "t1-led-street-lighting",
+ "run_id_a": "run_f1b10fb04a",
+ "run_id_b": "run_c70b788415",
+ "winner_a": "B1",
+ "winner_b": "B1",
+ "same_winner": true,
+ "max_weighted_score_delta": 4.0,
+ "scores_a": {
+  "B1": 86.74,
+  "B2": null,
+  "B3": 47.5,
+  "B4": null
+ },
+ "scores_b": {
+  "B1": 86.74,
+  "B2": null,
+  "B3": 43.5,
+  "B4": null
+ },
+ "elapsed_s": 162.7,
+ "credits": 0.117327,
+ "calls": 46,
+ "mandatory_correct": 20,
+ "mandatory_total": 20
+}

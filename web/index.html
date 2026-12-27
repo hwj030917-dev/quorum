@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quorum — Autonomous Tender Evaluation Board</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1220'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23e0b84c' font-family='Georgia'%3EQ%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark">Q</span>
+    <div>
+      <div class="name">QUORUM</div>
+      <div class="tag">Autonomous Tender Evaluation Board</div>
+    </div>
+  </div>
+  <div class="top-right">
+    <div class="pill" id="pill-health">connecting…</div>
+    <div class="pill ghost" id="pill-usage">— credits</div>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="sidebar">
+    <h3>Tender dossiers</h3>
+    <div id="tender-list" class="list"></div>
+    <h3>Runs</h3>
+    <div id="run-list" class="list small"></div>
+    <div class="side-note">
+      <b>How it works.</b> Quorum Guard scans each bid for hidden instructions, then five independent
+      evaluator agents assess every bidder. A red-team examiner challenges the draft, the panel
+      answers, and a deterministic scoring engine seals the numbers. Nothing is awarded until a
+      named human signs.
+    </div>
+  </aside>
+
+  <section class="content">
+    <div id="tender-head"></div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="overview">Overview</button>
+      <button data-tab="board">Board room</button>
+      <button data-tab="bidders">Bidders</button>
+      <button data-tab="evidence">Evidence</button>
+      <button data-tab="report">Report</button>
+    </nav>
+    <div id="tab-body"></div>
+  </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

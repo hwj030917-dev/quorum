@@ -1,0 +1,20 @@
+# Render Blueprint — free plan, no card. Set ADAPTION_API_KEY in the dashboard (sync: false).
+services:
+  - type: web
+    name: quorum-board
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ADAPTION_API_KEY
+        sync: false
+      - key: QUORUM_DB
+        value: /tmp/quorum.db
+      - key: QUORUM_MODEL_WORKER
+        value: gemma-4-31b-it
+      - key: QUORUM_MODEL_JUDGE
+        value: qwen3.5-397b
+      - key: QUORUM_MAX_CREDITS
+        value: "2.0"

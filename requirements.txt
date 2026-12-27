@@ -1,0 +1,2 @@
+# Quorum has no third-party runtime dependencies — Python 3.12 standard library only.
+# (Dev-only tools: playwright, matplotlib, pillow — used by tools/*.py to make screenshots and the chart.)

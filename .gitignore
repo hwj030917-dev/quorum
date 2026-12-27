@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+.env.*
+data/
+*.db
+*.db-wal
+*.db-shm
+!benchmark/results/benchmark.db
+benchmark/results/benchmark.log
+benchmark/results/*_stability.db*
+out/
+.pytest_cache/
+dist/
